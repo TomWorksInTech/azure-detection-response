@@ -1,0 +1,5 @@
+[
+    {"OperationName": "User signed in", "Actor": "tom@example.com"},
+    {"OperationName": "Add service principal credentials", "Actor":"attacker@example.com", "Target": "billing-app"},
+    {"OperationName": "Update user", "Actor": "admin@example.com", "Target": "hr-app"}
+]
